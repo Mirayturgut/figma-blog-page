@@ -1,0 +1,112 @@
+*{
+  box-sizing: border-box;
+  padding: 0px;
+  margin: 0;
+}
+body{
+  width: 1440px;
+  height: 3531px;
+  background-color: #ffffff;
+  background-repeat: no-repeat;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  
+}
+.container{
+  width: 1110px;
+  padding-top: 80px;
+  padding-left: 165px;
+  margin-bottom: 44px;
+}
+h1{
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 48px;
+  letter-spacing: -0.4px;
+  margin-bottom: 28px;
+}
+p{
+  color: #52647C;
+  font-weight: 100;
+  font-size: 14px;
+  line-height: 24px;
+  
+}
+.middle{
+  vertical-align: middle;
+  width: 28px;
+  height: 28px;
+  border-radius: 20px;
+  margin-right: 12px;
+  margin-bottom: 16px;
+}
+.macbook{
+  margin-left: 165px;
+  margin-right: 165px;
+  width: 950px;
+  height: 624px;
+  top: 293px;
+  margin-bottom: 24px;
+}
+.p1{
+  color: #212121;
+  font-weight: 100;
+  font-size: 16px;
+  line-height: 28px;
+  margin-left: 166px ;
+  margin-bottom: 54.5px;
+}
+.macstudio{
+  margin-left: 166px ;
+  margin-bottom: 54.5px;
+  margin-right: 165px;
+}
+.macstudio img {
+  width: 420px;     /* görsel boyutu */
+  height: 387px;
+  margin-right: 40px;  /* görselle yazı arası boşluk */
+  float: left;
+}
+.macstudio h5 {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 30px;
+  margin-bottom: 12px;
+  margin-right: 165px;
+}
+.macstudio p {
+  font-weight: 100;
+  font-size: 16px;
+  line-height: 28px;
+  color: #212121;
+  margin-right: 165px;
+}
+.stevejobs img{
+  width: 950px;
+  height: 347px;
+  margin-top: 54.5px;
+  margin-bottom: 80px;
+}
+.applewatch{
+  margin-right: 125px;
+}
+.applewatch img{
+  float: right;
+  width: 480px;
+  height: 387px;
+  border-radius: 6px;
+  margin-left: 24px;
+}
+.video{
+  margin-top: 85px;
+}
+.video h5{
+  font-weight: 500;
+  font-size: 30px;
+  line-height: 37px;
+  letter-spacing: -0.35px;
+}
+.video img{
+  width: 950px;
+  height: 624px;
+  top: 69px;
+}
